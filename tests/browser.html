@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Browser checks</title>
+<style>body{font:14px ui-sans-serif,system-ui;margin:16px} iframe{width:1280px;height:900px;border:1px solid #ccc} pre{white-space:pre-wrap}</style>
+<h3>Growth Experiment Studio: browser checks</h3>
+<pre id="result">running…</pre>
+<iframe id="app" src="../index.html"></iframe>
+<script src="browser-checks.js"></script>
+<script>
+  const frame = document.getElementById('app');
+  frame.addEventListener('load', async () => {
+    const out = await window.runBrowserChecks(frame);
+    document.getElementById('result').textContent =
+      'RESULT ' + JSON.stringify({ pass: out.pass, total: out.total, fails: out.fails });
+    document.title = out.fails.length ? 'FAIL' : 'PASS';
+  });
+</script>
