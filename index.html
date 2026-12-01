@@ -5,36 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Growth Experiment Studio</title>
   <meta name="description" content="Interactive portfolio demo: diagnose a trial-activation problem, pick an experiment, and make a decision. All data is simulated.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23243BB5'/%3E%3Cpath d='M7 22l6-7 5 4 7-10' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <meta name="theme-color" content="#0c1430">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230c1430'/%3E%3Crect x='7' y='9' width='4' height='14' rx='1.5' fill='%23ffffff'/%3E%3Crect x='14' y='13' width='4' height='10' rx='1.5' fill='%237b93ff'/%3E%3Crect x='21' y='17' width='4' height='6' rx='1.5' fill='%23ff7a5c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css?v=8">
 </head>
 <body>
   <a class="skip" href="#view">Skip to content</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <div class="brand">
-        <span class="logo" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M7 22l6-7 5 4 7-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="sb-brand">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="9" fill="#1b2650"/><rect x="7" y="9" width="4" height="14" rx="1.5" fill="#ffffff"/><rect x="14" y="13" width="4" height="10" rx="1.5" fill="#7b93ff"/><rect x="21" y="17" width="4" height="6" rx="1.5" fill="#ff7a5c"/></svg>
         </span>
-        <div>
-          <div class="brand-name">Growth Experiment Studio</div>
-          <div class="brand-sub">Case study: Loomwork, a fictional B2B workflow tool</div>
-        </div>
+        <span class="sb-name">Growth Experiment<br>Studio</span>
       </div>
-      <span class="sim-badge" title="Every number, quote and result in this demo is invented for illustration.">Simulated data</span>
+
+      <div class="sb-workspace">
+        <span class="ws-avatar" aria-hidden="true">L</span>
+        <span class="ws-text"><b>Loomwork</b><span>Fictional B2B workflow tool</span></span>
+      </div>
+
+      <nav class="stepper" id="stepper" aria-label="Progress"></nav>
+
+      <dl class="sb-question">
+        <dt>Business question</dt>
+        <dd>Trial sign-ups look healthy, but too few teams activate. What should marketing fix before spending more to acquire users?</dd>
+      </dl>
+
+      <p class="sb-foot">Portfolio demo. Every number, quote and result is simulated.</p>
+    </aside>
+
+    <div class="app">
+      <header class="topbar">
+        <div class="crumbs" id="crumbs"><span>Loomwork</span><span class="sep" aria-hidden="true">/</span><span>Trial activation review</span></div>
+        <span class="sim-badge" title="Every number, quote and result in this demo is invented for illustration."><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7.3v3.7M8 5v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Simulated data</span>
+      </header>
+
+      <main id="view" tabindex="-1"></main>
+
+      <footer class="foot">
+        Portfolio demo. Loomwork, its customers, quotes, funnel and A/B results are fictional and simulated; nothing here describes a real product or real users.
+      </footer>
     </div>
-    <nav class="wrap stepper" id="stepper" aria-label="Progress"></nav>
-  </header>
+  </div>
 
-  <main class="wrap" id="view" tabindex="-1"></main>
-
-  <footer class="wrap foot">
-    Portfolio demo. Loomwork, its customers, quotes, funnel and A/B results are fictional and simulated; nothing here describes a real product or real users.
-  </footer>
-
-  <script src="js/stats.js?v=5"></script>
-  <script src="js/data.js?v=5"></script>
-  <script src="js/analysis.js?v=5"></script>
-  <script src="js/app.js?v=5"></script>
+  <script src="js/stats.js?v=8"></script>
+  <script src="js/data.js?v=8"></script>
+  <script src="js/analysis.js?v=8"></script>
+  <script src="js/app.js?v=8"></script>
 </body>
 </html>
